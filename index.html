@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SederhanaLMS Online</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <h1>SederhanaLMS — SMAN 1 Cidahu</h1>
+  <div>Guru: Aprizal</div>
+</header>
+
+<div class="container">
+  <div class="card" id="loginCard">
+    <h2>Login Siswa</h2>
+    <input type="text" id="nama" placeholder="Nama Siswa">
+    <input type="text" id="kelas" placeholder="Kelas">
+    <button class="btn" id="loginBtn">Login</button>
+  </div>
+
+  <div class="card" id="lmsCard" style="display:none">
+    <h2 id="welcome"></h2>
+
+    <label>Pilih Mata Pelajaran</label>
+    <select id="mapelSelect" onchange="loadMapel()">
+      <option value="">Pilih Mata Pelajaran</option>
+    </select>
+
+    <div id="materi"></div>
+
+    <div class="card" id="lkpdCard"></div>
+
+    <div id="statusMsg" class="status" style="display:none"></div>
+    <button class="btn secondary" onclick="logout()">Logout</button>
+  </div>
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

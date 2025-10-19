@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f6f9ff;
+    color: #111;
+  }
+  
+  header {
+    background: #0b76ef;
+    color: white;
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  header h1 {
+    margin: 0;
+    font-size: 20px;
+  }
+  
+  .container {
+    padding: 16px;
+    max-width: 1000px;
+    margin: auto;
+  }
+  
+  .card {
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.04);
+    margin-bottom: 12px;
+  }
+  
+  input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 4px 0;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    box-sizing: border-box;
+  }
+  
+  .btn {
+    padding: 8px 16px;
+    background: #0b76ef;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .btn.secondary {
+    background: #999;
+  }
+  
+  .status {
+    margin-top: 8px;
+    padding: 8px;
+    border-radius: 6px;
+  }
+  
+  @media (max-width:600px){
+    header h1 { font-size: 16px; }
+    iframe { height: 200px; }
+  }
+  
